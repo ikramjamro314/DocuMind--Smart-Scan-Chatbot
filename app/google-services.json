@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "602491116009",
+    "project_id": "docu-mind",
+    "storage_bucket": "docu-mind.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:602491116009:android:4ac84d7aeaba4354c95378",
+        "android_client_info": {
+          "package_name": "com.example.documind"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "602491116009-cjdfabtvir6gngq41ksrpctvnivkhnv7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.documind",
+            "certificate_hash": "8259f945e7b7ed2487e81c7b88d82d6dc94a9598"
+          }
+        },
+        {
+          "client_id": "602491116009-tbahguguukl0afofu82p0ko6r0sconv5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyChAoOv52KQFKSITveml0DFLXNULWOj6qc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "602491116009-tbahguguukl0afofu82p0ko6r0sconv5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
